@@ -10,7 +10,8 @@
   ],
   "thumb": "/images/posts/the-light-of-stars/Book.JPG",
   "date": "2026-11-27",
-  "tags": ["illustration", "multi-page", "digital"]
+  "tags": ["illustration", "multi-page", "digital"],
+  "shop-link": "https://ko-fi.com/s/eb61ba2b27"
 }
 ---
 
