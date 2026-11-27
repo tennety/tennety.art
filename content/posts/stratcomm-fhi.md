@@ -2,11 +2,11 @@
 {
   "title": "Ek Kadam Aur (One More Step)",
   "images": [
-	"images/social-stigma-lores.png",
-	"images/covid-options-lores.png",
-	"images/Poster_2_lores.png"
+	"/images/posts/stratcomm-fhi/social-stigma-lores.png",
+	"/images/posts/stratcomm-fhi/covid-options-lores.png",
+	"/images/posts/stratcomm-fhi/Poster_2_lores.png"
    ],
-  "thumb": "images/social-stigma-lores-thumb.png",
+  "thumb": "/images/posts/stratcomm-fhi/social-stigma-lores-thumb.png",
   "date": "2022-10-05",
   "tags": ["illustration", "multi-page", "digital"],
   "orientation": "landscape"

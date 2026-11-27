@@ -1,8 +1,8 @@
 ---
 {
   "title": "Smiley Face",
-  "images": [ "images/SmileyFace-lores.jpeg" ],
-  "thumb": "images/smiley.png",
+  "images": [ "/images/posts/smiley-face/SmileyFace-lores.jpeg" ],
+  "thumb": "/images/posts/smiley-face/smiley.png",
   "date": "2019-06-12",
   "tags": ["comic", "single-page", "auto-bio", "digital"],
   "orientation": "portrait"

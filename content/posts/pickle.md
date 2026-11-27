@@ -1,8 +1,8 @@
 ---
 {
   "title": "Pickle",
-  "images": [ "images/pickle.jpg" ],
-  "thumb": "images/pickle.jpg",
+  "images": [ "/images/posts/pickle/pickle.jpg" ],
+  "thumb": "/images/posts/pickle/pickle.jpg",
   "date": "2018-12-15",
   "tags": ["illustration", "portrait", "traditional"],
   "orientation": "landscape"

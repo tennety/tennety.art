@@ -1,8 +1,8 @@
 ---
 {
   "title": "Tongue-tied",
-  "images": [ "images/TMAS-FC.png",  "images/TMAS-P1.png",  "images/TMAS-P2.png",  "images/TMAS-P3.png",  "images/TMAS-P4.png" ],
-  "thumb": "images/TMAS-FC-thumb.png",
+  "images": [ "/images/posts/tongue-tied/TMAS-FC.png",  "/images/posts/tongue-tied/TMAS-P1.png",  "/images/posts/tongue-tied/TMAS-P2.png",  "/images/posts/tongue-tied/TMAS-P3.png",  "/images/posts/tongue-tied/TMAS-P4.png" ],
+  "thumb": "/images/posts/tongue-tied/TMAS-FC-thumb.png",
   "date": "2024-04-25",
   "shop-link": "https://ko-fi.com/s/0f7a784215",
   "tags": ["comic", "multi-page", "surreal", "digital"],

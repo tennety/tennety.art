@@ -52,7 +52,9 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
    - `🖼️ Image` — Upload images locally
 4. Click **Publish Post** to save
 
-Images are saved to `public/uploads/` and referenced in the markdown.
+Images are saved to `public/images/uploads/` and referenced in the markdown.
+Existing post images live under `public/images/posts/<slug>/`; site-wide images
+live under `public/images/site/`.
 
 ### Manual Markdown
 
@@ -124,7 +126,11 @@ content/
 ├── posts/
     └── example.md            # Example post
 public/
-├── uploads/                  # User-uploaded images
+├── images/
+│   ├── posts/                # Images grouped by post slug
+│   ├── site/                 # Site-wide images
+│   ├── unassigned/           # Images not referenced by the site
+│   └── uploads/              # User-uploaded images
 ```
 
 ## Customization
@@ -148,9 +154,9 @@ Modify frontmatter in posts to add custom fields (e.g., tags, featured image, et
 
 **SSR Hydration Errors**: Already handled with `immediatelyRender: false` on the TipTap editor.
 
-**Images Not Showing**: Check `public/uploads/` directory exists and images were saved there.
+**Images Not Showing**: Check the referenced image exists under `public/images/`.
 
-**Build Fails**: Ensure `content/posts/` and `public/uploads/` directories exist.
+**Build Fails**: Ensure `content/posts/` exists and referenced images are available.
 
 ## License
 

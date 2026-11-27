@@ -1,8 +1,8 @@
 ---
 {
   "title": "Trillium",
-  "images": [ "images/trillium.png" ],
-  "thumb": "images/trillium.png",
+  "images": [ "/images/posts/trillium/trillium.png" ],
+  "thumb": "/images/posts/trillium/trillium.png",
   "date": "2021-02-05",
   "tags": ["illustration", "digital", "nature"],
   "orientation": "portrait"

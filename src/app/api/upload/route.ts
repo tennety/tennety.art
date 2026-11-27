@@ -28,5 +28,5 @@ export async function POST(req: NextRequest) {
   const buffer = await file.arrayBuffer()
   fs.writeFileSync(filePath, Buffer.from(buffer))
 
-  return NextResponse.json({url: `/images/${filename}`})
+  return NextResponse.json({url: `/images/uploads/${filename}`})
 }

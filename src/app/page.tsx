@@ -23,7 +23,7 @@ export default async function HomePage() {
         <div className="mb-4 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
           <div className="mascot-hero p-2">
             <Image
-              src="/images/Front.png"
+              src="/images/site/Front.png"
               alt="A towhee bird on a branch saying Comics! Illustration!"
               width={160}
               height={227}

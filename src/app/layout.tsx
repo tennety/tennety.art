@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     siteName: 'The Art of Chandu Tennety',
     title: 'The Art of Chandu Tennety',
     description: 'Independent comic creator, cartoonist and illustrator',
-    images: [{url: '/images/hummer-swing-bw.png'}],
+    images: [{url: '/images/site/hummer-swing-bw.png'}],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'The Art of Chandu Tennety',
     description: 'Independent comic creator, cartoonist and illustrator',
-    images: ['/images/hummer-swing-bw.png'],
+    images: ['/images/site/hummer-swing-bw.png'],
   },
 };
 

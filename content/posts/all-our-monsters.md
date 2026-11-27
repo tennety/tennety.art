@@ -1,8 +1,8 @@
 ---
 {
   "title": "All Our Monsters #1",
-  "images": [ "images/AOM-fc-lores.png",  "images/AOM-p1-lores.png",  "images/AOM-p2-lores.png",  "images/AOM-p3-lores.png",  "images/AOM-p4-lores.png" ],
-  "thumb": "images/AOM-fc-thumb-lores.png",
+  "images": [ "/images/posts/all-our-monsters/AOM-fc-lores.png",  "/images/posts/all-our-monsters/AOM-p1-lores.png",  "/images/posts/all-our-monsters/AOM-p2-lores.png",  "/images/posts/all-our-monsters/AOM-p3-lores.png",  "/images/posts/all-our-monsters/AOM-p4-lores.png" ],
+  "thumb": "/images/posts/all-our-monsters/AOM-fc-thumb-lores.png",
   "date": "2024-04-24",
   "shop-link": "https://ko-fi.com/s/3ce306b068",
   "tags": ["comic", "multi-page", "fantasy", "digital"],

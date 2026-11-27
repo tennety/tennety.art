@@ -1,8 +1,8 @@
 ---
 {
   "title": "Music to My Years",
-  "images": [ "images/music-to-my-years.png" ],
-  "thumb": "images/music-to-my-years-thumb.png",
+  "images": [ "/images/posts/music-to-my-years/music-to-my-years.png" ],
+  "thumb": "/images/posts/music-to-my-years/music-to-my-years-thumb.png",
   "date": "2020-10-01",
   "tags": ["comic", "single-page", "auto-bio", "digital"],
   "orientation": "portrait"

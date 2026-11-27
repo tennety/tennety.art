@@ -1,8 +1,8 @@
 ---
 {
   "title": "Catch Yourself",
-  "images": [ "images/catch-yourself.png" ],
-  "thumb": "images/catch-yourself-thumb.png",
+  "images": [ "/images/posts/catch-yourself/catch-yourself.png" ],
+  "thumb": "/images/posts/catch-yourself/catch-yourself-thumb.png",
   "date": "2019-09-01",
   "shop-link": "https://shop.tennety.art/product/catch-yourself-comic-poster",
   "tags": ["comic", "single-page", "digital"],

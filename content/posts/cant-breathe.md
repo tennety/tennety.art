@@ -1,8 +1,8 @@
 ---
 {
   "title": "Can't breathe",
-  "images": [ "images/cant-breathe.png" ],
-  "thumb": "images/cant-breathe-thumb.png",
+  "images": [ "/images/posts/cant-breathe/cant-breathe.png" ],
+  "thumb": "/images/posts/cant-breathe/cant-breathe-thumb.png",
   "date": "2020-06-01",
   "tags": ["cartoon", "digital"],
   "orientation": "portrait"

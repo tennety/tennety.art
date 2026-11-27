@@ -1,8 +1,8 @@
 ---
 {
   "title": "The Transformation of Things",
-  "images": [ "images/butterfly.jpg" ],
-  "thumb": "images/butterfly-thumb.jpg",
+  "images": [ "/images/posts/butterfly/butterfly.jpg" ],
+  "thumb": "/images/posts/butterfly/butterfly-thumb.jpg",
   "date": "2019-09-09",
   "tags": ["comic", "single-page", "digital"],
   "orientation": "portrait"

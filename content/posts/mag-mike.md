@@ -1,8 +1,8 @@
 ---
 {
   "title": "Mag and Mike",
-  "images": [ "images/mag-mike.jpg" ],
-  "thumb": "images/mag-mike.jpg",
+  "images": [ "/images/posts/mag-mike/mag-mike.jpg" ],
+  "thumb": "/images/posts/mag-mike/mag-mike.jpg",
   "date": "2020-11-01",
   "tags": ["illustration", "portrait", "traditional"],
   "orientation": "landscape"

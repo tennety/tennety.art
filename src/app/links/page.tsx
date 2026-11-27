@@ -28,7 +28,7 @@ export default function LinksPage() {
         <div className="mb-8 flex flex-col items-center">
           <div className="mascot-hero p-2 mb-4">
             <Image
-              src="/images/Front.png"
+              src="/images/site/Front.png"
               alt="A towhee bird on a branch saying Comics! Illustration!"
               width={180}
               height={255}

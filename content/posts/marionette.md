@@ -2,14 +2,14 @@
 {
   "title": "The Marionette",
   "images": [
-	"images/Chandu-Marionette-1-lores.jpeg",
-	"images/Chandu-Marionette-2-3-double-lores.jpeg",
-	"images/Chandu-Marionette-4-lores.jpeg",
-	"images/Chandu-Marionette-5-lores.jpeg",
-	"images/Chandu-Marionette-6-lores.jpeg",
-	"images/Chandu-Marionette-7-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-1-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-2-3-double-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-4-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-5-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-6-lores.jpeg",
+	"/images/posts/marionette/Chandu-Marionette-7-lores.jpeg",
    ],
-  "thumb": "images/Chandu-Marionette-lores-thumb.jpeg",
+  "thumb": "/images/posts/marionette/Chandu-Marionette-lores-thumb.jpeg",
   "date": "2021-07-12",
   "tags": ["comic", "multi-page", "digital"],
   "orientation": "portrait"
